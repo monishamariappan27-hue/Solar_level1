@@ -1,0 +1,25 @@
+﻿state,period_id,regional_new_rooftop_capacity_mw,company_module_sales_mw,confirmed_orders_next_month_mw,qualified_pipeline_next_month_mw
+Gujarat,P01,5.2,1.08,,
+Gujarat,P02,5.56,1.13,,
+Gujarat,P03,5.72,1.2,,
+Gujarat,P04,5.98,1.25,,
+Gujarat,P05,6.24,1.32,,
+Gujarat,P06,6.5,1.38,1.7,0.9
+Rajasthan,P01,3.9,0.72,,
+Rajasthan,P02,4.17,0.76,,
+Rajasthan,P03,4.29,0.8,,
+Rajasthan,P04,4.48,0.84,,
+Rajasthan,P05,4.68,0.88,,
+Rajasthan,P06,4.88,0.92,1.2,0.8
+Maharashtra,P01,7.1,1.43,,
+Maharashtra,P02,7.6,1.5,,
+Maharashtra,P03,7.81,1.59,,
+Maharashtra,P04,8.16,1.66,,
+Maharashtra,P05,8.52,1.74,,
+Maharashtra,P06,8.88,1.83,2.0,1.4
+Uttar Pradesh,P01,5.0,0.91,,
+Uttar Pradesh,P02,5.35,0.96,,
+Uttar Pradesh,P03,5.5,1.01,,
+Uttar Pradesh,P04,5.75,1.06,,
+Uttar Pradesh,P05,6.0,1.11,,
+Uttar Pradesh,P06,6.25,1.16,1.5,1.0
